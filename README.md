@@ -13,12 +13,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/icon-composer-mcp"><img src="https://img.shields.io/npm/v/icon-composer-mcp" alt="npm version"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/npm/l/icon-composer-mcp" alt="license"></a>
-  <img src="https://img.shields.io/badge/platform-macOS-blue" alt="platform">
-  <img src="https://img.shields.io/badge/MCP-compatible-green" alt="MCP compatible">
+  <a href="https://www.npmjs.com/package/icon-composer-mcp"><img src="https://badgen.net/npm/v/icon-composer-mcp" alt="npm version"></a>
+  <a href="LICENSE"><img src="https://badgen.net/npm/license/icon-composer-mcp" alt="license"></a>
+  <img src="https://badgen.net/badge/platform/macOS/blue" alt="platform">
+  <img src="https://badgen.net/badge/MCP/compatible/green" alt="MCP compatible">
   <a href="https://glama.ai/mcp/servers/ethbak/icon-composer-mcp"><img src="https://glama.ai/mcp/servers/ethbak/icon-composer-mcp/badges/score.svg" alt="Glama score"></a>
-
 </p>
 
 ---
